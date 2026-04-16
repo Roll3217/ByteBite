@@ -1,0 +1,126 @@
+/* Authentication Styles */
+
+.auth-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: var(--spacing-lg);
+  background: linear-gradient(135deg, var(--secondary-blue) 0%, var(--primary-orange) 100%);
+}
+
+.auth-container {
+  max-width: 400px;
+  width: 100%;
+  background-color: white;
+  padding: var(--spacing-2xl);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.auth-container h2 {
+  text-align: center;
+  color: var(--text-dark);
+  margin-bottom: var(--spacing-xl);
+  font-size: 1.8rem;
+}
+
+.auth-form {
+  margin-bottom: var(--spacing-xl);
+}
+
+.form-group {
+  margin-bottom: var(--spacing-lg);
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: var(--spacing-sm);
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.form-group input {
+  width: 100%;
+  padding: var(--spacing-md);
+  border: 2px solid var(--border-light);
+  border-radius: var(--radius-md);
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: var(--primary-orange);
+  box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+}
+
+.auth-form .btn {
+  width: 100%;
+  padding: var(--spacing-lg);
+  font-size: 1rem;
+  margin-top: var(--spacing-md);
+}
+
+.auth-form .btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-toggle {
+  text-align: center;
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid var(--border-light);
+}
+
+.auth-toggle p {
+  margin-bottom: 0;
+  color: var(--text-muted);
+}
+
+.toggle-btn {
+  background-color: transparent;
+  border: none;
+  color: var(--primary-orange);
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: underline;
+  padding: 0;
+  margin-left: 0.5rem;
+  transition: var(--transition);
+}
+
+.toggle-btn:hover {
+  color: var(--primary-orange-dark);
+}
+
+.demo-credentials {
+  background-color: var(--bg-light);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-md);
+  margin-top: var(--spacing-lg);
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.demo-credentials p {
+  margin-bottom: var(--spacing-sm);
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.demo-credentials small {
+  display: block;
+  color: var(--text-muted);
+  margin-bottom: 0.25rem;
+}
+
+@media (max-width: 768px) {
+  .auth-container {
+    padding: var(--spacing-lg);
+  }
+
+  .auth-container h2 {
+    font-size: 1.5rem;
+  }
+}
